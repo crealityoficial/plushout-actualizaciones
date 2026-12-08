@@ -1,1 +1,25 @@
+Copyright (c) 2026 Creality Games. Todos los derechos reservados.
 
+Este repositorio contiene únicamente los paquetes de datos y actualización (archivos .pck) del videojuego Plushout, publicados exclusivamente para permitir las actualizaciones automáticas del juego.
+
+Queda estrictamente prohibido copiar, modificar, redistribuir, descompilar, realizar ingeniería inversa, extraer recursos o utilizar estos archivos, total o parcialmente, sin el permiso previo y por escrito del titular de los derechos.
+
+ATRIBUCIÓN DE TERCEROS:
+Plushout está desarrollado con el motor Godot Engine (distribuido bajo la licencia MIT) e incluye recursos de terceros, cada uno sujeto a sus respectivas licencias. El uso de dichos componentes no otorga ningún derecho sobre los archivos propietarios de Plushout.
+
+EXENCIÓN DE RESPONSABILIDAD:
+ESTOS ARCHIVOS SE PROPORCIONAN "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO, EXPRESA O IMPLÍCITA. EN NINGÚN CASO EL TITULAR DE LOS DERECHOS SERÁ RESPONSABLE DE NINGÚN DAÑO O PERJUICIO DERIVADO DEL USO O IMPOSIBILIDAD DE USO DE ESTE REPOSITORIO.
+
+---
+
+Copyright (c) 2026 Creality Games. All rights reserved.
+
+This repository contains solely the data and update packages (.pck files) for the video game Plushout, published exclusively to enable automatic game updates.
+
+Copying, modifying, redistributing, decompiling, reverse engineering, extracting assets, or using these files, in whole or in part, without prior written permission from the copyright holder is strictly prohibited.
+
+THIRD-PARTY ATTRIBUTION:
+Plushout is built with Godot Engine (distributed under the MIT License) and includes third-party assets, each subject to its own respective license. The use of such components does not grant any rights over Plushout's proprietary files.
+
+DISCLAIMER OF WARRANTY:
+THESE FILES ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF OR INABILITY TO USE THIS REPOSITORY.
